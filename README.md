@@ -57,14 +57,12 @@ patients ──┬── diagnoses
 ## Local Setup
 
 ```bash
-git clone https://github.com/adamnajimdeen/DataMedQuery.git
+git clone https://github.com/adam-najimdeen/DataMedQuery.git
 cd DataMedQuery
 npm install
 cp .env.example .env   # fill in your required environment variables
 npm run dev
 ```
-
-*(Replace `adamnajimdeen` with the repository owner username if needed.)*
 
 ---
 
